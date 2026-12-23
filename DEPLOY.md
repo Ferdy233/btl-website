@@ -1,7 +1,10 @@
 # Putting the website live on the VPS
 
 The website runs on the same Hostinger VPS as the registration system (168.231.116.95), next to the other apps.
-It uses **port 3100** (3000 is taken by the shop, 5100 by the registration system).
+It uses **port 3200** (3000 is the shop, 3100 is ANLIMA, 5100 is the registration system).
+
+The website needs **Node 22** (Next.js needs 20.9 or newer). The server's default Node 18 stays as it is for the
+other apps; Node 22 is installed with nvm and used only for the website.
 
 | Address | What it is |
 | --- | --- |
@@ -33,14 +36,21 @@ git push -u origin main
 ## 3. Install it on the VPS
 
 ```bash
+# Node 22 for the website only; the default stays the server's Node 18
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+source ~/.bashrc
+nvm install 22
+nvm alias default system
+
 cd /var/www
 git clone https://github.com/Ferdy233/btl-website.git
 cd btl-website
+nvm use 22
 npm ci
 npm run build
-pm2 start npm --name btl-website -- start -- -p 3100
+pm2 start node_modules/next/dist/bin/next --name btl-website --interpreter "$(nvm which 22)" -- start -p 3200
 pm2 save
-curl -sI http://localhost:3100 | head -1     # should say 200 OK
+curl -s http://localhost:3200 | grep -o "<title>[^<]*</title>"   # should show the website's title
 ```
 
 ## 4. Nginx and HTTPS
@@ -57,7 +67,7 @@ server {
     server_name bonwiretechlab.com www.bonwiretechlab.com;
 
     location / {
-        proxy_pass http://127.0.0.1:3100;
+        proxy_pass http://127.0.0.1:3200;
         proxy_http_version 1.1;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
@@ -85,7 +95,7 @@ Run certbot only after step 1 has taken effect (`ping bonwiretechlab.com` shows 
 ## Updating later
 
 ```bash
-cd /var/www/btl-website && git pull && npm ci && npm run build && pm2 restart btl-website
+cd /var/www/btl-website && nvm use 22 && git pull && npm ci && npm run build && pm2 restart btl-website
 ```
 
 ## Settings (optional)
