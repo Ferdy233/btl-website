@@ -17,7 +17,7 @@ export function LearningPathways({ id }: { id?: string }) {
           description="From their first steps into technology to building more advanced projects, our learning pathways help children explore, create and develop practical skills at every stage."
         />
 
-        <ul className="mx-auto mt-12 grid max-w-[1308px] gap-[30px] md:grid-cols-3 lg:mt-[30px]">
+        <ul className="mx-auto mt-12 grid max-w-[1308px] gap-[20px] sm:grid-cols-2 sm:gap-[30px] lg:mt-[30px] lg:grid-cols-3">
           {pathways.map((p) => (
             <li
               key={p.number}
@@ -34,7 +34,7 @@ export function LearningPathways({ id }: { id?: string }) {
               <p className="mt-[15px] flex-1 text-[16px] leading-[1.5]">{p.description}</p>
               <Link
                 href="/programs#pathways"
-                className="mt-[25px] inline-flex h-[70px] min-w-[250px] items-center justify-between gap-2.5 self-start rounded-btn bg-cream px-[25px] text-[16px] leading-[15px] font-semibold whitespace-nowrap text-brand transition-colors hover:bg-white"
+                className="mt-[25px] inline-flex h-[60px] items-center justify-between gap-2.5 self-stretch rounded-btn bg-cream px-[22px] text-[15px] leading-[18px] font-semibold text-brand transition-colors hover:bg-white sm:text-[16px] xl:h-[70px] xl:min-w-[250px] xl:self-start xl:px-[25px] xl:whitespace-nowrap"
               >
                 {p.cta}
                 <span aria-hidden className="font-inter text-[14px] font-semibold">

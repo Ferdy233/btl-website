@@ -51,8 +51,8 @@ export function PageHero({
         aria-hidden
         className={`absolute inset-0 -z-10 bg-gradient-to-r from-navy-950/95 via-navy-950/70 to-navy-950/10 ${
           overlay === "strong"
-            ? "lg:from-navy-950/95 lg:via-navy-950/65 lg:to-navy-950/5"
-            : "lg:from-navy-950/60 lg:via-transparent lg:to-transparent"
+            ? "xl:from-navy-950/95 xl:via-navy-950/65 xl:to-navy-950/5"
+            : "xl:from-navy-950/90 xl:via-navy-950/45 xl:to-transparent min-[1600px]:from-navy-950/60 min-[1600px]:via-transparent"
         }`}
       />
 

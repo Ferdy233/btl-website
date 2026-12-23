@@ -22,7 +22,7 @@ export function ProductsTeaser() {
         className="pointer-events-none absolute top-1/2 right-[-300px] -z-10 size-[1335px] max-w-none -translate-y-1/2"
       />
 
-      <div className="container-site grid items-center gap-10 py-16 lg:min-h-[528px] lg:grid-cols-[minmax(0,647px)_1fr] lg:py-0">
+      <div className="container-site grid items-center gap-6 pt-16 pb-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:gap-8 md:py-16 xl:min-h-[528px] xl:grid-cols-[minmax(0,647px)_1fr] xl:py-0">
         <div className="flex flex-col gap-[15px]">
           <p className="text-eyebrow">EXPLORE OUR COLLECTION</p>
           <h2 className="text-h2 max-w-[582px]">Discover the Tools to Build What&apos;s Next.</h2>
@@ -34,13 +34,14 @@ export function ProductsTeaser() {
             Explore Products
           </ButtonLink>
         </div>
-        <div className="relative aspect-[1074/604] w-full lg:absolute lg:top-[-41px] lg:right-[max(32px,calc((100vw-1728px)/2+32px))] lg:w-[min(1074px,58vw)]">
+        {/* The kits sit in the right half of the photo, so smaller screens crop to them */}
+        <div className="relative aspect-[5/4] w-full md:aspect-square xl:-my-[41px] xl:aspect-[1074/604]">
           <Image
             src="/images/products-kits.webp"
             alt="Robotics and STEM kits displayed on stepped blue podiums"
             fill
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            className="object-contain"
+            sizes="(min-width: 1280px) 58vw, (min-width: 768px) 50vw, 100vw"
+            className="object-cover object-[78%_center] xl:object-contain"
           />
         </div>
       </div>

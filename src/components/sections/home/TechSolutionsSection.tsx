@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function TechSolutionGrid({ linked = true }: { linked?: boolean }) {
   return (
-    <ul className="grid gap-[30px] sm:grid-cols-2 xl:grid-cols-4">
+    <ul className="grid gap-[20px] sm:grid-cols-2 sm:gap-[30px] min-[1400px]:grid-cols-4">
       {techSolutions.map((s) => {
         const Icon = s.icon;
         const body = (

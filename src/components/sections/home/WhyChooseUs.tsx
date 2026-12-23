@@ -27,14 +27,14 @@ const reasons = [
 export function WhyChooseUs() {
   return (
     <section className="bg-navy-900 py-20 lg:py-[140px]">
-      <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,729fr)_minmax(0,813fr)] lg:gap-[57px]">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-card border-[5px] border-white lg:aspect-auto lg:min-h-[1052px]">
+      <div className="container-site grid gap-12 xl:grid-cols-[minmax(0,729fr)_minmax(0,813fr)] xl:gap-[57px]">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-card border-[5px] border-white sm:aspect-[16/10] xl:aspect-auto xl:min-h-[1052px]">
           <Image
             src="/images/child-robotics-project.webp"
             alt="Boy building a wheeled robot from a kit in a classroom"
             fill
-            sizes="(min-width: 1024px) 45vw, 100vw"
-            className="object-cover"
+            sizes="(min-width: 1280px) 45vw, 100vw"
+            className="object-cover object-[center_40%]"
           />
         </div>
 
@@ -51,11 +51,11 @@ export function WhyChooseUs() {
             description="We believe technology should create opportunities. Through practical learning, creative problem-solving and innovative digital solutions, we help individuals and organisations turn ideas into real-world possibilities."
           />
 
-          <ul className="flex flex-col gap-[30px]">
+          <ul className="grid gap-[20px] md:grid-cols-2 md:gap-[30px] xl:grid-cols-1">
             {reasons.map((r) => (
               <li
                 key={r.title}
-                className="flex flex-col gap-5 rounded-card bg-navy-800 p-6 sm:flex-row sm:items-center sm:gap-[26px] lg:min-h-[172px] lg:px-[26px]"
+                className="flex flex-col gap-5 rounded-card bg-navy-800 p-6 xl:min-h-[172px] xl:flex-row xl:items-center xl:gap-[26px] xl:px-[26px]"
               >
                 <span className="flex size-[100px] shrink-0 items-center justify-center rounded-full bg-navy-900">
                   <Image src={r.icon.src} alt="" width={r.icon.w} height={r.icon.h} unoptimized />

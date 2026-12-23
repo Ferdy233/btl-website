@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { site } from "@/content/site";
 import { EnquiryForm, type Field } from "@/components/forms/EnquiryForm";
 import { PageHero } from "@/components/ui/PageHero";
@@ -44,6 +44,14 @@ const faqs = [
     a: "Every Saturday, with a morning session from 9:00 AM to 12:00 PM and an afternoon session from 1:00 PM to 5:00 PM.",
   },
   {
+    q: "Do you run sessions on weekdays or online?",
+    a: "Yes. Alongside our weekend sessions we run midweek after-school sessions with homework support, and online sessions are available too.",
+  },
+  {
+    q: "Do you sell laptops?",
+    a: "Yes. We supply Primebook 2 laptops (Neo, Pro and Max) to individuals and institutions, each with a 1-year warranty.",
+  },
+  {
     q: "Does my child need any experience?",
     a: "No. Beginners are welcome — we place every learner in a pathway that matches their age and experience.",
   },
@@ -54,10 +62,12 @@ const faqs = [
 ];
 
 const contactCards = [
-  { icon: MapPin, label: "Visit us", value: site.contact.address },
+  { icon: MapPin, label: "Visit us", value: `${site.contact.address}
+${site.contact.landmark}` },
   { icon: Phone, label: "Call us", value: site.contact.phone, href: site.contact.phoneHref },
+  { icon: MessageCircle, label: "WhatsApp us", value: site.contact.phone, href: site.contact.whatsappHref },
   { icon: Mail, label: "Email us", value: site.contact.email, href: `mailto:${site.contact.email}` },
-  { icon: Clock, label: "Saturday classes", value: "9:00 AM – 12:00 PM · 1:00 PM – 5:00 PM" },
+  { icon: Clock, label: "Saturday classes", value: "9:00 AM – 12:00 PM\n1:00 PM – 5:00 PM" },
 ];
 
 export default function ContactPage() {
@@ -75,7 +85,7 @@ export default function ContactPage() {
       />
 
       <section className="bg-cream py-20 text-navy-950 lg:py-[100px]">
-        <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:gap-[60px]">
+        <div className="container-site grid grid-cols-[minmax(0,1fr)] gap-12 xl:grid-cols-[minmax(0,1fr)_minmax(0,400px)] xl:gap-[50px] min-[1400px]:grid-cols-[minmax(0,1fr)_minmax(0,520px)] min-[1400px]:gap-[60px]">
           <div className="rounded-card bg-white p-6 shadow-card sm:p-10">
             <h2 className="text-h2 text-navy-950">Send Us a Message</h2>
             <p className="mt-3 mb-8 text-[16px] text-navy-950/75">Fields marked * are required.</p>
@@ -89,7 +99,7 @@ export default function ContactPage() {
             </Suspense>
           </div>
 
-          <ul className="flex flex-col gap-[20px]">
+          <ul className="grid content-start gap-[20px] md:grid-cols-2 xl:grid-cols-1">
             {contactCards.map((c) => {
               const Icon = c.icon;
               const content = (
@@ -97,9 +107,9 @@ export default function ContactPage() {
                   <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-navy-600 text-white">
                     <Icon aria-hidden className="size-7" />
                   </span>
-                  <span>
+                  <span className="min-w-0">
                     <span className="block text-[14px] font-semibold text-navy-700">{c.label}</span>
-                    <span className="block text-[18px] font-semibold">{c.value}</span>
+                    <span className="block text-[16px] font-semibold whitespace-pre-line [overflow-wrap:anywhere] xl:text-[18px]">{c.value}</span>
                   </span>
                 </>
               );

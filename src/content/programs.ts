@@ -46,6 +46,7 @@ export const programmes: Programme[] = [
     details:
       "Through age-appropriate projects, learners train simple models, explore computer vision and voice, and talk about the ethics of AI.",
     topics: ["How AI learns", "Image & voice recognition", "Training simple models", "Responsible AI"],
+    image: "/images/teach-ai.webp",
   },
   {
     slug: "3d-design-printing",
@@ -54,6 +55,7 @@ export const programmes: Programme[] = [
     details:
       "Learners sketch, model and print their own designs, learning to iterate on prototypes like real engineers and product designers.",
     topics: ["3D modelling", "Prototyping", "Printing & finishing", "Design thinking"],
+    image: "/images/teach-3d-design.webp",
   },
   {
     slug: "game-development",
@@ -62,6 +64,7 @@ export const programmes: Programme[] = [
     details:
       "Learners plan game mechanics, create characters and levels, and program interactive experiences they can share with friends and family.",
     topics: ["Game design", "Characters & levels", "Game logic", "Publishing & sharing"],
+    image: "/images/teach-game-dev.webp",
   },
 ];
 
@@ -107,4 +110,37 @@ export const pathways: Pathway[] = [
 export const saturdaySessions = [
   { label: "Morning Session", time: "9:00 AM – 12:00 PM" },
   { label: "Afternoon Session", time: "1:00 PM – 5:00 PM" },
+];
+
+// The ways to join. Names match the registration form (register.bonwiretechlab.com);
+// `programme` is the registration form's value, so "Enrol" opens the form with this class already chosen.
+export const learningModes = [
+  {
+    id: "weekend",
+    programme: "weekend_robotics",
+    title: "Weekend Robotics & Coding",
+    text: "Hands-on robotics and coding every Saturday, with a morning and an afternoon session.",
+    detail: "Sat · 9:00 AM – 12:00 PM or 1:00 PM – 5:00 PM",
+  },
+  {
+    id: "midweek",
+    programme: "midweek_afterschool",
+    title: "Midweek After-School",
+    text: "After-school robotics and coding during the week, with homework support included.",
+    detail: "Weekdays after school · Homework support",
+  },
+  {
+    id: "online",
+    programme: "saturday_online",
+    title: "Saturday Online Class",
+    text: "Virtual STEM learning on Saturdays, so your child can take part from home.",
+    detail: "Saturdays · Join from home",
+  },
+  {
+    id: "holiday",
+    programme: "holiday_intensive",
+    title: "Holiday Intensive STEM",
+    text: "An immersive STEM programme that keeps young minds building during the school holidays.",
+    detail: "During the school holidays",
+  },
 ];

@@ -20,5 +20,5 @@ npm run build && npm start
 Home and About are built from the Figma file; the other pages are new designs in the same style.
 
 ## Before launch
-- Search for `TODO` and `DRAFT` — placeholder copy, social links, and forms (they currently open the visitor's email app; connect a form service or API route).
+- Search for `TODO` and `DRAFT` — placeholder copy and forms (they currently open the visitor's email app; connect a form service or API route).
 - Replace stand-in photos on the About page and the icon panels for AI / 3D Design / Game Development.

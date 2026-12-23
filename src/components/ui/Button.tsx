@@ -12,7 +12,7 @@ const variants: Record<Variant, string> = {
 };
 
 const base =
-  "inline-flex h-[60px] min-w-[200px] items-center justify-center gap-2.5 rounded-btn px-7 text-center text-[16px] leading-[20px] font-semibold transition-colors sm:leading-[15px] sm:whitespace-nowrap duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:h-[70px] sm:min-w-[250px]";
+  "max-sm:w-full inline-flex h-[60px] min-w-[200px] items-center justify-center gap-2.5 rounded-btn px-7 text-center text-[16px] leading-[20px] font-semibold transition-colors sm:leading-[15px] sm:whitespace-nowrap duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:h-[70px] sm:min-w-[250px]";
 
 type ButtonLinkProps = {
   href: string;

@@ -3,6 +3,7 @@ import { CtaBanner } from "@/components/ui/CtaBanner";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionStack } from "@/components/ui/SectionStack";
 import { LearningPathways } from "@/components/sections/home/LearningPathways";
+import { PartnerSchools } from "@/components/sections/home/PartnerSchools";
 import { ProductsTeaser } from "@/components/sections/home/ProductsTeaser";
 import { SaturdayClasses } from "@/components/sections/home/SaturdayClasses";
 import { SchoolsSection } from "@/components/sections/home/SchoolsSection";
@@ -11,6 +12,7 @@ import { Testimonials } from "@/components/sections/home/Testimonials";
 import { WhatWeDo } from "@/components/sections/home/WhatWeDo";
 import { WhatWeTeach } from "@/components/sections/home/WhatWeTeach";
 import { WhyChooseUs } from "@/components/sections/home/WhyChooseUs";
+import { registerUrl } from "@/content/site";
 
 export default function HomePage() {
   return (
@@ -18,6 +20,7 @@ export default function HomePage() {
       <PageHero
         image="/images/home-hero.webp"
         imageAlt="Smiling boy holding a robotic arm he built in a technology lab"
+        imagePosition="80% center"
         title={
           <>
             Building Tomorrow&apos;s <br className="hidden sm:block" />
@@ -27,7 +30,7 @@ export default function HomePage() {
         description="We equip young minds with practical STEM skills and help businesses and institutions solve real-world challenges through innovative technology solutions."
         actions={
           <>
-            <ButtonLink href="/enroll" variant="white">
+            <ButtonLink href={registerUrl} variant="white">
               Enroll Now
             </ButtonLink>
             <ButtonLink href="/technology-solutions" variant="outline-white">
@@ -43,6 +46,7 @@ export default function HomePage() {
       <LearningPathways />
       <ProductsTeaser />
       <SchoolsSection />
+      <PartnerSchools showCta />
       <TechSolutionsSection />
       <Testimonials />
       <CtaBanner

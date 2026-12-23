@@ -2,6 +2,10 @@
 
 /* Design tokens taken from the Bonwire Tech Lab Figma file */
 @theme {
+  /* Desktop layouts start at 1152px (not Tailwind's default 1280px) so laptops
+     running Windows display scaling (e.g. 1920px at 150% = ~1263px) get them */
+  --breakpoint-xl: 72rem;
+
   --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
   --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
@@ -52,11 +56,11 @@
 
   /* Heading scale used throughout the design */
   .text-display {
-    @apply text-[44px] leading-[1.08] font-medium sm:text-[60px] lg:text-[80px] lg:leading-[85px];
+    @apply text-[38px] leading-[1.1] font-medium min-[400px]:text-[42px] sm:text-[56px] lg:text-[68px] min-[1400px]:text-[80px] min-[1400px]:leading-[85px];
   }
 
   .text-h2 {
-    @apply text-[32px] leading-[1.15] font-semibold sm:text-[40px] lg:text-[48px] lg:leading-[50px];
+    @apply text-[30px] leading-[1.15] font-semibold sm:text-[38px] lg:text-[44px] xl:text-[48px] xl:leading-[50px];
   }
 
   .text-h3 {

@@ -37,21 +37,23 @@ export function WhatWeDo() {
           {services.map((s) => (
             <article
               key={s.title}
-              className="relative flex min-h-[560px] flex-col justify-end overflow-hidden rounded-card bg-white p-5 shadow-card lg:h-[625px]"
+              className="relative flex flex-col overflow-hidden rounded-card bg-white shadow-card xl:h-[625px] xl:justify-end xl:p-5"
             >
-              <Image
-                src={s.image}
-                alt={s.alt}
-                fill
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover"
-              />
-              <div className="relative flex flex-col gap-[15px] rounded-card bg-white p-6 text-navy-950 lg:min-h-[235px] lg:px-[41px] lg:py-[17px] lg:pb-[26px]">
+              <div className="relative aspect-[16/10] w-full xl:absolute xl:inset-0 xl:aspect-auto">
+                <Image
+                  src={s.image}
+                  alt={s.alt}
+                  fill
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative flex flex-1 flex-col gap-[15px] bg-white p-6 text-navy-950 sm:p-8 xl:flex-none xl:rounded-card xl:px-[41px] xl:py-[17px] xl:pb-[26px] xl:min-h-[235px]">
                 <h3 className="text-h3 lg:leading-[30px]">{s.title}</h3>
                 <p className="max-w-[647px] text-[16px] leading-[26px] font-medium lg:leading-[30px]">
                   {s.description}
                 </p>
-                <ButtonLink href={s.href} arrow className="mt-1 self-start sm:min-w-[250px]">
+                <ButtonLink href={s.href} arrow className="mt-auto self-start pt-0 xl:mt-1">
                   {s.cta}
                 </ButtonLink>
               </div>

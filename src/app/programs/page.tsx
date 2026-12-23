@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Bot, Box, Check, Gamepad2 } from "lucide-react";
-import { programmes } from "@/content/programs";
+import { Bot, Box, CalendarDays, Check, Gamepad2, MonitorPlay, School, Sun } from "lucide-react";
+import { learningModes, programmes } from "@/content/programs";
 import { ButtonLink } from "@/components/ui/Button";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionStack } from "@/components/ui/SectionStack";
+import { enrolUrl, registerUrl, site } from "@/content/site";
 import { LearningPathways } from "@/components/sections/home/LearningPathways";
 import { SaturdayClasses } from "@/components/sections/home/SaturdayClasses";
 
@@ -14,6 +15,13 @@ export const metadata: Metadata = {
   title: "Programs",
   description:
     "Hands-on STEM programmes in robotics, coding, electronics, AI, 3D design and game development for learners aged 6–18 in Accra.",
+};
+
+const modeIcons: Record<string, typeof Bot> = {
+  weekend: CalendarDays,
+  midweek: School,
+  online: MonitorPlay,
+  holiday: Sun,
 };
 
 const fallbackIcons: Record<string, typeof Bot> = {
@@ -36,7 +44,7 @@ export default function ProgramsPage() {
         description="Practical STEM programmes that help young people explore robotics, coding, electronics, AI and more — building creativity, confidence and future-ready skills along the way."
         actions={
           <>
-            <ButtonLink href="/enroll" variant="white">
+            <ButtonLink href={registerUrl} variant="white">
               Enroll Now
             </ButtonLink>
             <ButtonLink href="#pathways" variant="outline-white">
@@ -86,13 +94,53 @@ export default function ProgramsPage() {
                         </li>
                       ))}
                     </ul>
-                    <ButtonLink href={`/enroll?programme=${p.slug}`} variant="white" arrow className="mt-4 self-start">
+                    <ButtonLink href={registerUrl} variant="white" arrow className="mt-4 self-start">
                       Enrol Now
                     </ButtonLink>
                   </div>
                 </article>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      <section id="ways-to-learn" className="scroll-mt-8 bg-cream py-20 lg:py-[100px]">
+        <div className="container-site">
+          <SectionHeading
+            eyebrow="WAYS TO LEARN"
+            title="Coding & Robotics for Ages 6–18."
+            description="AI, IoT and STEM projects on a schedule that suits your family: at weekends, after school, online or in the school holidays."
+            tone="dark"
+          />
+          <ul className="mt-12 grid gap-[20px] md:grid-cols-2 lg:mt-[60px] lg:gap-[30px] xl:grid-cols-4">
+            {learningModes.map((mode) => {
+              const Icon = modeIcons[mode.id] ?? Bot;
+              return (
+                <li key={mode.id} className="flex flex-col rounded-card bg-white p-[28px] text-navy-950 shadow-card">
+                  <span className="flex size-[64px] items-center justify-center rounded-full bg-navy-600 text-white">
+                    <Icon aria-hidden className="size-7" strokeWidth={1.6} />
+                  </span>
+                  <h3 className="mt-[22px] text-[22px] leading-[1.3] font-semibold">{mode.title}</h3>
+                  <p className="mt-[10px] flex-1 text-[16px] leading-[1.5] text-navy-700">{mode.text}</p>
+                  <p className="mt-[18px] text-[14px] font-semibold text-brand">{mode.detail}</p>
+                  <a
+                    href={enrolUrl(mode.programme)}
+                    className="mt-[18px] inline-flex items-center gap-1.5 self-start text-[16px] font-semibold text-navy-950 underline-offset-4 hover:underline"
+                  >
+                    Enrol <span aria-hidden>→</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+          <div className="mt-12 flex flex-wrap justify-center gap-[20px]">
+            <ButtonLink href={registerUrl} variant="navy">
+              Enrol Now
+            </ButtonLink>
+            <ButtonLink href={site.contact.whatsappHref} variant="outline-navy">
+              WhatsApp {site.contact.phone}
+            </ButtonLink>
           </div>
         </div>
       </section>
@@ -106,7 +154,7 @@ export default function ProgramsPage() {
         description="Tell us a little about your child's age and interests and we'll recommend the programme and session that suits them best."
         actions={
           <>
-            <ButtonLink href="/enroll" variant="white">
+            <ButtonLink href={registerUrl} variant="white">
               Enrol Your Child
             </ButtonLink>
             <ButtonLink href="/contact" variant="outline-white">

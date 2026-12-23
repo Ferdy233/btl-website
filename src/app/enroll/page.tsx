@@ -33,7 +33,11 @@ const fields: Field[] = [
     label: "Preferred session",
     type: "select",
     half: true,
-    options: saturdaySessions.map((s) => ({ value: s.label, label: `${s.label} (${s.time})` })),
+    options: [
+      ...saturdaySessions.map((s) => ({ value: `Saturday ${s.label}`, label: `Saturday ${s.label.toLowerCase()} (${s.time})` })),
+      { value: "Midweek after-school", label: "Midweek after-school (with homework support)" },
+      { value: "Online", label: "Online sessions" },
+    ],
   },
   { name: "notes", label: "Anything we should know?", type: "textarea", placeholder: "Interests, prior experience, questions…" },
 ];

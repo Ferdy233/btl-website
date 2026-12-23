@@ -61,13 +61,13 @@ export default function TechnologySolutionsPage() {
       </section>
 
       <section className="bg-navy-950 py-20 lg:py-[116px]">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-[57px]">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-card border-[5px] border-white">
+        <div className="container-site grid items-center gap-12 xl:grid-cols-2 xl:gap-[57px]">
+          <div className="relative aspect-[4/3] overflow-hidden md:aspect-[16/9] xl:aspect-[4/3] rounded-card border-[5px] border-white">
             <Image
               src="/images/professional-laptop.webp"
               alt="Developers reviewing code together"
               fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
+              sizes="(min-width: 1280px) 50vw, 100vw"
               className="object-cover"
             />
           </div>

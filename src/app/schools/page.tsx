@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { BookOpenCheck, Building2, Laptop, Monitor, Trophy, Users } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SectionStack } from "@/components/ui/SectionStack";
 import { SchoolServiceGrid } from "@/components/sections/home/SchoolsSection";
+import { PartnerSchools } from "@/components/sections/home/PartnerSchools";
 
 export const metadata: Metadata = {
   title: "Schools & Institutions",
@@ -19,6 +21,16 @@ const steps = [
   { title: "Tailored plan", text: "We recommend equipment, curriculum units and a training schedule that fits your school." },
   { title: "Setup & training", text: "We install equipment, set up your STEM space and train your teachers to lead sessions." },
   { title: "Ongoing support", text: "We stay on hand with technical support, new project ideas and progress check-ins." },
+];
+
+// From the "Our Products & Services" flyer.
+const extras = [
+  { icon: Monitor, title: "Robotics & Computer Labs", text: "Design, setup and deployment of complete robotics and computer labs." },
+  { icon: BookOpenCheck, title: "STEM Curriculum", text: "Ready-to-use curriculum for schools and STEM centres." },
+  { icon: Users, title: "School Partnerships", text: "Robotics clubs, STEM programmes and implementation support." },
+  { icon: Building2, title: "STEM Centre Enhancement", text: "Equipment, curriculum, training and technical support for STEM centres." },
+  { icon: Trophy, title: "International Robotics Competitions", text: "Preparing students to compete in global STEM competitions." },
+  { icon: Laptop, title: "Laptops & Robotics Kits", text: "Institutional supply of Primebook laptops and wholesale robotics kits.", href: "/products" },
 ];
 
 const outcomes = [
@@ -38,7 +50,7 @@ export default function SchoolsPage() {
         overlay="strong"
         eyebrow="FOR SCHOOLS & INSTITUTIONS"
         title="Build a Stronger STEM Learning Environment."
-        description="Give your students more opportunities to explore technology through practical learning. We support schools with robotics equipment, curriculum integration, teacher training and technical support."
+        description="Give your students more opportunities to explore technology through practical learning. We support schools and STEM centres with robotics and computer labs, curriculum, teacher training and technical support."
         actions={
           <>
             <ButtonLink href="#partner" variant="white">
@@ -51,8 +63,10 @@ export default function SchoolsPage() {
         }
       />
 
+      <PartnerSchools id="partners" />
+
       <section className="bg-navy-600 py-20 lg:py-[100px]">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-[minmax(0,882px)_minmax(0,651px)] lg:justify-between">
+        <div className="container-site grid items-center gap-12 min-[1400px]:grid-cols-[minmax(0,882px)_minmax(0,651px)] min-[1400px]:justify-between">
           <div>
             <SectionHeading
               align="left"
@@ -64,15 +78,56 @@ export default function SchoolsPage() {
               <SchoolServiceGrid />
             </div>
           </div>
-          <div className="relative aspect-[651/675] overflow-hidden rounded-card">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-card md:aspect-[16/9] min-[1400px]:aspect-[651/675]">
             <Image
               src="/images/schools-1.webp"
               alt="Students in teal uniforms building a model house with electronics"
               fill
-              sizes="(min-width: 1024px) 651px, 100vw"
+              sizes="(min-width: 1400px) 651px, 100vw"
               className="object-cover"
             />
           </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-4 lg:py-0">
+        <div className="container-site">
+          <SectionHeading
+            eyebrow="FROM EQUIPMENT TO FULL IMPLEMENTATION"
+            title="Build a Sustainable STEM Programme."
+            description="We equip schools and STEM centres with the technology, curriculum, training and support needed to build STEM programmes that last."
+            tone="dark"
+          />
+          <ul className="mt-12 grid gap-[20px] sm:grid-cols-2 lg:mt-[60px] lg:gap-[30px] xl:grid-cols-3">
+            {extras.map((item) => {
+              const Icon = item.icon;
+              const body = (
+                <>
+                  <span className="flex size-[64px] shrink-0 items-center justify-center rounded-full bg-navy-600 text-white">
+                    <Icon aria-hidden className="size-7" strokeWidth={1.6} />
+                  </span>
+                  <span>
+                    <span className="block text-[20px] leading-[1.3] font-semibold text-navy-950">{item.title}</span>
+                    <span className="mt-2 block text-[16px] leading-[1.5] text-navy-700">{item.text}</span>
+                  </span>
+                </>
+              );
+              return (
+                <li key={item.title}>
+                  {item.href ? (
+                    <a
+                      href={item.href}
+                      className="flex h-full gap-[20px] rounded-card bg-tint-blue p-[26px] transition-colors hover:bg-sky"
+                    >
+                      {body}
+                    </a>
+                  ) : (
+                    <div className="flex h-full gap-[20px] rounded-card bg-tint-blue p-[26px]">{body}</div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
 
@@ -94,10 +149,10 @@ export default function SchoolsPage() {
               </li>
             ))}
           </ol>
-          <ul className="mt-[30px] grid gap-[30px] md:grid-cols-3">
+          <ul className="mt-[30px] grid gap-[30px] lg:grid-cols-3">
             {outcomes.map((o) => (
               <li key={o.value} className="rounded-card border border-white/15 p-[26px] text-center">
-                <p className="text-[32px] font-semibold text-gold">{o.value}</p>
+                <p className="text-[26px] font-semibold whitespace-nowrap text-gold lg:text-[32px]">{o.value}</p>
                 <p className="mt-2 text-[16px] text-white/85">{o.label}</p>
               </li>
             ))}

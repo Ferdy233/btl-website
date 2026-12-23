@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { mainNav, moreNav } from "@/content/site";
+import { registerUrl, mainNav, moreNav } from "@/content/site";
 import { Logo } from "@/components/ui/Logo";
 
 function isActive(pathname: string, href: string) {
@@ -49,14 +49,14 @@ export function Navbar() {
 
   return (
     <header className="absolute inset-x-0 top-4 z-50 sm:top-8 xl:top-[68px]">
-      <div className="container-site xl:px-[104px]">
+      <div className="container-site min-[1400px]:px-[104px]">
         <nav
           aria-label="Main"
           className="relative flex h-[76px] items-center justify-between rounded-[25px] bg-white pr-3 pl-6 text-navy-950 shadow-[0_10px_40px_-12px_rgba(6,23,44,0.35)] xl:h-[98px] xl:pr-[27px] xl:pl-[37px]"
         >
           <Logo />
 
-          <ul className="hidden items-center gap-6 text-[15px] leading-[10px] font-medium xl:flex 2xl:gap-[45px]">
+          <ul className="hidden items-center gap-5 text-[15px] leading-[10px] font-medium xl:flex min-[1400px]:gap-7 2xl:gap-[45px]">
             {mainNav.map((link) => {
               const active = isActive(pathname, link.href);
               return (
@@ -105,8 +105,8 @@ export function Navbar() {
 
           <div className="flex items-center gap-2">
             <Link
-              href="/enroll"
-              className="hidden h-[52px] items-center justify-center rounded-btn bg-navy-950 px-6 text-[15px] font-semibold text-white transition-colors hover:bg-navy-800 sm:inline-flex xl:h-[70px] xl:w-[200px] 2xl:w-[250px]"
+              href={registerUrl}
+              className="hidden h-[52px] items-center justify-center rounded-btn bg-navy-950 px-6 text-[15px] font-semibold text-white transition-colors hover:bg-navy-800 sm:inline-flex xl:h-[70px] min-[1400px]:w-[200px] 2xl:w-[250px]"
             >
               Enroll Now
             </Link>
@@ -146,7 +146,7 @@ export function Navbar() {
               })}
             </ul>
             <Link
-              href="/enroll"
+              href={registerUrl}
               onClick={() => setMobileOpen(false)}
               className="mt-3 flex h-[60px] items-center justify-center rounded-btn bg-navy-950 font-semibold text-white"
             >

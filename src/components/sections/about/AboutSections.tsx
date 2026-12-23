@@ -3,13 +3,14 @@ import { Eye, Target } from "lucide-react";
 import { aboutServices, approach, audiences, purpose, whyBtl } from "@/content/about";
 import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { registerUrl } from "@/content/site";
 
 export function WhoWeAre() {
   return (
     <section className="overflow-hidden bg-navy-950 py-20 lg:py-[124px]">
-      <div className="container-site grid items-center gap-14 lg:grid-cols-[minmax(0,857px)_minmax(0,706px)] lg:gap-[44px]">
+      <div className="container-site grid items-center gap-14 xl:grid-cols-[minmax(0,857px)_minmax(0,706px)] xl:gap-[44px]">
         {/* Two overlapping photo circles, as laid out in the Figma frame */}
-        <div className="relative mx-auto aspect-[857/1025] w-full max-w-[560px] lg:max-w-none">
+        <div className="relative mx-auto aspect-[857/1025] w-full max-w-[520px] xl:max-w-none">
           <div className="absolute top-0 right-0 aspect-square w-full overflow-hidden rounded-full border-[6px] border-navy-800">
             <Image
               src="/images/schools-1.webp"
@@ -234,7 +235,7 @@ export function AboutCta() {
           develop a digital solution for your organisation, Bonwire Tech Lab is ready to help you take the next step.
         </p>
         <div className="mt-[15px] flex flex-wrap gap-[20px] lg:gap-[30px]">
-          <ButtonLink href="/enroll" variant="white">
+          <ButtonLink href={registerUrl} variant="white">
             Get Started
           </ButtonLink>
           <ButtonLink href="/contact" variant="outline-white">

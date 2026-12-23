@@ -1,23 +1,35 @@
 export const site = {
   name: "Bonwire Tech Lab",
   shortName: "BTL",
-  tagline: "Building Tomorrow's Innovators Today.",
+  tagline: "Building Innovation. Empowering Futures.",
   description:
     "Bonwire Tech Lab is a technology and innovation company making technology practical, accessible and meaningful through STEM education, robotics and digital solutions.",
   contact: {
     address: "Spintex Road, Rainbow, Accra, Ghana",
+    landmark: "Same yard as Chickenman",
     phone: "059 197 2399",
     phoneHref: "tel:+233591972399",
+    whatsappHref: "https://wa.me/233591972399",
     email: "info@bonwiretechlab.com",
   },
-  // TODO: replace with the real social profile URLs.
   socials: [
-    { label: "Facebook", href: "#" },
-    { label: "Instagram", href: "#" },
-    { label: "LinkedIn", href: "#" },
-    { label: "X", href: "#" },
+    { label: "Facebook", href: "https://www.facebook.com/share/1AhVLjuL9E/" },
+    { label: "Instagram", href: "https://www.instagram.com/bonwiretechlab" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/bonwire-tech-lab/" },
+    { label: "TikTok", href: "https://www.tiktok.com/@bonwiretechlab" },
   ],
 } as const;
+
+/**
+ * The registration and fees system (a separate app). "Enroll" buttons open its registration form,
+ * and the contact and newsletter forms post to its /api/public endpoints.
+ * Both can be changed at build time with NEXT_PUBLIC_REGISTER_URL and NEXT_PUBLIC_FORMS_API.
+ */
+export const registerUrl = process.env.NEXT_PUBLIC_REGISTER_URL || "https://register.bonwiretechlab.com";
+/** The registration form with one class already chosen (values from learningModes[].programme). */
+export const enrolUrl = (programme?: string) => (programme ? `${registerUrl}/?programme=${programme}` : registerUrl);
+
+export const formsApi = (process.env.NEXT_PUBLIC_FORMS_API || registerUrl).replace(/\/$/, "");
 
 export type NavLink = { label: string; href: string };
 

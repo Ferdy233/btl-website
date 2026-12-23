@@ -44,7 +44,7 @@ export function SchoolServiceGrid() {
 export function SchoolsSection() {
   return (
     <section className="bg-navy-600 py-20 lg:pt-[56px] lg:pb-[100px]">
-      <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,882px)_minmax(0,651px)] lg:justify-between lg:gap-[70px]">
+      <div className="container-site grid gap-12 min-[1400px]:grid-cols-[minmax(0,882px)_minmax(0,651px)] min-[1400px]:justify-between min-[1400px]:gap-[70px]">
         <div>
           <SectionHeading
             align="left"
@@ -60,7 +60,7 @@ export function SchoolsSection() {
           </ButtonLink>
         </div>
 
-        <div className="relative hidden min-h-[675px] self-center lg:block">
+        <div className="relative hidden min-h-[675px] self-center min-[1400px]:block">
           <div className="absolute top-0 right-0 h-[411px] w-[85%] overflow-hidden rounded-card">
             <Image
               src="/images/schools-1.webp"
@@ -80,7 +80,7 @@ export function SchoolsSection() {
             />
           </div>
         </div>
-        <div className="relative aspect-[4/3] overflow-hidden rounded-card lg:hidden">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-card sm:aspect-[16/9] lg:aspect-[21/9] min-[1400px]:hidden">
           <Image
             src="/images/schools-2.webp"
             alt="Teacher guiding pupils as they program a robot car on laptops"
