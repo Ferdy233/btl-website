@@ -42,13 +42,13 @@ export function WhoWeAre() {
             accessible and meaningful.
           </p>
           <p className="max-w-[634px] text-[16px] leading-[21px] font-medium text-white/90">
-            We bring together STEM education, robotics and digital development to create opportunities for young
+            We bring together STEAM education, robotics and digital development to create opportunities for young
             learners, support educational institutions and help organisations turn their ideas into
             technology-driven solutions.
           </p>
           {[
             {
-              title: "STEM Education & Robotics",
+              title: "STEAM Education & Robotics",
               text: "We create practical learning experiences that introduce young people to robotics, coding and emerging technologies through exploration, experimentation and hands-on projects.",
             },
             {
@@ -231,7 +231,7 @@ export function AboutCta() {
         <p className="text-eyebrow">LET&apos;S BUILD THE FUTURE TOGETHER</p>
         <h2 className="text-h2 max-w-[582px]">Let&apos;s Create Something Amazing Together.</h2>
         <p className="max-w-[647px] text-[16px] leading-[25px] font-medium">
-          Whether you&apos;re looking to introduce your child to technology, bring STEM learning to your school or
+          Whether you&apos;re looking to introduce your child to technology, bring STEAM learning to your school or
           develop a digital solution for your organisation, Bonwire Tech Lab is ready to help you take the next step.
         </p>
         <div className="mt-[15px] flex flex-wrap gap-[20px] lg:gap-[30px]">

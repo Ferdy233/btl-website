@@ -4,13 +4,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const services = [
   {
-    title: "STEM Education & Robotics",
+    title: "STEAM Education & Robotics",
     description:
-      "We help children develop practical technology skills through robotics, coding, electronics, artificial intelligence and other engaging STEM learning experiences.",
+      "We help children develop practical technology skills through robotics, coding, electronics, artificial intelligence and other engaging STEAM learning experiences.",
     cta: "Explore Our Programs",
     href: "/programs",
     image: "/images/child-building-robot.webp",
-    alt: "Boy assembling an orange robotic arm in a STEM classroom",
+    alt: "Boy assembling an orange robotic arm in a STEAM classroom",
   },
   {
     title: "Technology Solutions",

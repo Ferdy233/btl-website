@@ -4,13 +4,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const schoolServices = [
   {
-    title: "Robotics & STEM Equipment",
-    text: "Provide learners with access to robotics kits, technology tools and equipment that support practical STEM activities.",
+    title: "Robotics & STEAM Equipment",
+    text: "Provide learners with access to robotics kits, technology tools and equipment that support practical STEAM activities.",
     icon: { src: "/icons/school-robot.svg", w: 46, h: 45 },
   },
   {
-    title: "STEM Curriculum Integration",
-    text: "Support the introduction of structured STEM learning experiences into your school's existing educational programme.",
+    title: "STEAM Curriculum Integration",
+    text: "Support the introduction of structured STEAM learning experiences into your school's existing educational programme.",
     icon: { src: "/icons/school-book.svg", w: 54, h: 41 },
   },
   {
@@ -20,7 +20,7 @@ export const schoolServices = [
   },
   {
     title: "Technical Support & Implementation",
-    text: "Get support with setting up, integrating and maintaining practical STEM learning environments within your institution.",
+    text: "Get support with setting up, integrating and maintaining practical STEAM learning environments within your institution.",
     icon: { src: "/icons/school-gear.svg", w: 57, h: 57 },
   },
 ];
@@ -49,8 +49,8 @@ export function SchoolsSection() {
           <SectionHeading
             align="left"
             eyebrow="FOR SCHOOLS & INSTITUTIONS"
-            title="Build a Stronger STEM Learning Environment."
-            description="Give your students more opportunities to explore technology through practical learning. Bonwire Tech Lab works with schools and institutions to support STEM education through robotics equipment, curriculum integration, teacher training and technical support."
+            title="Build a Stronger STEAM Learning Environment."
+            description="Give your students more opportunities to explore technology through practical learning. Bonwire Tech Lab works with schools and institutions to support STEAM education through robotics equipment, curriculum integration, teacher training and technical support."
           />
           <div className="mt-12 lg:mt-[55px]">
             <SchoolServiceGrid />

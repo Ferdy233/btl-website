@@ -7,7 +7,7 @@ import { SectionStack } from "@/components/ui/SectionStack";
 
 export const metadata: Metadata = {
   title: "Enroll Now",
-  description: "Enrol your child in a Bonwire Tech Lab STEM programme or Saturday class.",
+  description: "Enrol your child in a Bonwire Tech Lab STEAM programme or Saturday class.",
 };
 
 const fields: Field[] = [
@@ -23,7 +23,7 @@ const fields: Field[] = [
     required: true,
     half: true,
     options: [
-      { value: "saturday-classes", label: "Saturday STEM Classes" },
+      { value: "saturday-classes", label: "Saturday STEAM Classes" },
       ...programmes.map((p) => ({ value: p.slug, label: p.title })),
       { value: "not-sure", label: "Not sure yet — please advise" },
     ],
@@ -48,7 +48,7 @@ export default function EnrollPage() {
       <PageHero
         size="compact"
         image="/images/child-building-robot.webp"
-        imageAlt="Boy assembling a robot in a STEM classroom"
+        imageAlt="Boy assembling a robot in a STEAM classroom"
         imagePosition="center"
         overlay="strong"
         eyebrow="ENROL YOUR CHILD"

@@ -22,9 +22,9 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "Students understand concepts better when they have the opportunity to explore and apply what they learn. Practical robotics and STEM activities encourage collaboration, curiosity and creative thinking. These are valuable experiences for developing future-ready learners.",
+      "Students understand concepts better when they have the opportunity to explore and apply what they learn. Practical robotics and STEAM activities encourage collaboration, curiosity and creative thinking. These are valuable experiences for developing future-ready learners.",
     name: "Mr. Daniel Owusu",
-    role: "STEM Educator",
+    role: "STEAM Educator",
   },
   {
     quote:

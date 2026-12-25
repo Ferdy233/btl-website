@@ -14,7 +14,7 @@ import { SaturdayClasses } from "@/components/sections/home/SaturdayClasses";
 export const metadata: Metadata = {
   title: "Programs",
   description:
-    "Hands-on STEM programmes in robotics, coding, electronics, AI, 3D design and game development for learners aged 6–18 in Accra.",
+    "Hands-on STEAM programmes in robotics, coding, electronics, AI, 3D design and game development for learners aged 6–18 in Accra.",
 };
 
 const modeIcons: Record<string, typeof Bot> = {
@@ -41,7 +41,7 @@ export default function ProgramsPage() {
         overlay="strong"
         eyebrow="OUR PROGRAMMES"
         title="Hands-On Learning for Curious Minds."
-        description="Practical STEM programmes that help young people explore robotics, coding, electronics, AI and more — building creativity, confidence and future-ready skills along the way."
+        description="Practical STEAM programmes that help young people explore robotics, coding, electronics, AI and more — building creativity, confidence and future-ready skills along the way."
         actions={
           <>
             <ButtonLink href={registerUrl} variant="white">
@@ -110,7 +110,7 @@ export default function ProgramsPage() {
           <SectionHeading
             eyebrow="WAYS TO LEARN"
             title="Coding & Robotics for Ages 6–18."
-            description="AI, IoT and STEM projects on a schedule that suits your family: at weekends, after school, online or in the school holidays."
+            description="AI, IoT and STEAM projects on a schedule that suits your family: at weekends, after school, online or in the school holidays."
             tone="dark"
           />
           <ul className="mt-12 grid gap-[20px] md:grid-cols-2 lg:mt-[60px] lg:gap-[30px] xl:grid-cols-4">

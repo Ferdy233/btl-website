@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Bonwire Tech Lab is a technology and innovation company making technology practical, accessible and meaningful through STEM education, robotics and digital solutions.",
+    "Bonwire Tech Lab is a technology and innovation company making technology practical, accessible and meaningful through STEAM education, robotics and digital solutions.",
 };
 
 export default function AboutPage() {
@@ -33,7 +33,7 @@ export default function AboutPage() {
             Empowering Futures.
           </>
         }
-        description="Bonwire Tech Lab is a technology and innovation company focused on making technology more accessible through practical STEM education, robotics and digital solutions. We work with learners, schools and organisations to develop skills, explore ideas and create solutions that make a difference."
+        description="Bonwire Tech Lab is a technology and innovation company focused on making technology more accessible through practical STEAM education, robotics and digital solutions. We work with learners, schools and organisations to develop skills, explore ideas and create solutions that make a difference."
         actions={
           <>
             <ButtonLink href="#our-story" variant="white">

@@ -57,7 +57,7 @@ export function Testimonials() {
         <SectionHeading
           eyebrow="WHAT PEOPLE SAY ABOUT US"
           title="Real Experiences. Inspiring Possibilities."
-          description="From a child's first robotics project to schools creating new opportunities for STEM learning, discover how Bonwire Tech Lab is making technology more engaging, practical and accessible."
+          description="From a child's first robotics project to schools creating new opportunities for STEAM learning, discover how Bonwire Tech Lab is making technology more engaging, practical and accessible."
         />
       </div>
       <div className="marquee-pause mt-12 flex flex-col gap-[30px] lg:mt-[30px]">

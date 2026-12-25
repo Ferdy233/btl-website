@@ -133,14 +133,14 @@ export const learningModes = [
     id: "online",
     programme: "saturday_online",
     title: "Saturday Online Class",
-    text: "Virtual STEM learning on Saturdays, so your child can take part from home.",
+    text: "Virtual STEAM learning on Saturdays, so your child can take part from home.",
     detail: "Saturdays · Join from home",
   },
   {
     id: "holiday",
     programme: "holiday_intensive",
-    title: "Holiday Intensive STEM",
-    text: "An immersive STEM programme that keeps young minds building during the school holidays.",
+    title: "Holiday Intensive STEAM",
+    text: "An immersive STEAM programme that keeps young minds building during the school holidays.",
     detail: "During the school holidays",
   },
 ];

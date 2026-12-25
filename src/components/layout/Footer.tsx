@@ -35,7 +35,7 @@ export function Footer() {
           <div className="flex flex-col gap-[30px]">
             <Logo tone="light" size="lg" className="self-start" />
             <p className="max-w-[611px] text-[16px] leading-[26px] text-white/85">
-              Building innovation and empowering futures through practical STEM education, robotics and
+              Building innovation and empowering futures through practical STEAM education, robotics and
               technology solutions. We help learners, schools and organisations turn ideas into possibilities.
             </p>
             <NewsletterForm />

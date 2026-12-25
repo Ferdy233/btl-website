@@ -12,30 +12,30 @@ import { PartnerSchools } from "@/components/sections/home/PartnerSchools";
 export const metadata: Metadata = {
   title: "Schools & Institutions",
   description:
-    "Robotics equipment, STEM curriculum integration, teacher training and technical support for schools and institutions in Ghana.",
+    "Robotics equipment, STEAM curriculum integration, teacher training and technical support for schools and institutions in Ghana.",
 };
 
 // Draft copy for a page not yet designed in Figma — review before launch.
 const steps = [
-  { title: "Consultation", text: "We visit or call to understand your learners, timetable, facilities and goals for STEM." },
+  { title: "Consultation", text: "We visit or call to understand your learners, timetable, facilities and goals for STEAM." },
   { title: "Tailored plan", text: "We recommend equipment, curriculum units and a training schedule that fits your school." },
-  { title: "Setup & training", text: "We install equipment, set up your STEM space and train your teachers to lead sessions." },
+  { title: "Setup & training", text: "We install equipment, set up your STEAM space and train your teachers to lead sessions." },
   { title: "Ongoing support", text: "We stay on hand with technical support, new project ideas and progress check-ins." },
 ];
 
 // From the "Our Products & Services" flyer.
 const extras = [
   { icon: Monitor, title: "Robotics & Computer Labs", text: "Design, setup and deployment of complete robotics and computer labs." },
-  { icon: BookOpenCheck, title: "STEM Curriculum", text: "Ready-to-use curriculum for schools and STEM centres." },
-  { icon: Users, title: "School Partnerships", text: "Robotics clubs, STEM programmes and implementation support." },
-  { icon: Building2, title: "STEM Centre Enhancement", text: "Equipment, curriculum, training and technical support for STEM centres." },
-  { icon: Trophy, title: "International Robotics Competitions", text: "Preparing students to compete in global STEM competitions." },
+  { icon: BookOpenCheck, title: "STEAM Curriculum", text: "Ready-to-use curriculum for schools and STEAM centres." },
+  { icon: Users, title: "School Partnerships", text: "Robotics clubs, STEAM programmes and implementation support." },
+  { icon: Building2, title: "STEAM Centre Enhancement", text: "Equipment, curriculum, training and technical support for STEAM centres." },
+  { icon: Trophy, title: "International Robotics Competitions", text: "Preparing students to compete in global STEAM competitions.", href: "/competitions" },
   { icon: Laptop, title: "Laptops & Robotics Kits", text: "Institutional supply of Primebook laptops and wholesale robotics kits.", href: "/products" },
 ];
 
 const outcomes = [
   { value: "Hands-on", label: "Project-based lessons students remember" },
-  { value: "Confident", label: "Teachers equipped to lead STEM sessions" },
+  { value: "Confident", label: "Teachers equipped to lead STEAM sessions" },
   { value: "Future-ready", label: "Learners practising real-world problem solving" },
 ];
 
@@ -49,8 +49,8 @@ export default function SchoolsPage() {
         imagePosition="center"
         overlay="strong"
         eyebrow="FOR SCHOOLS & INSTITUTIONS"
-        title="Build a Stronger STEM Learning Environment."
-        description="Give your students more opportunities to explore technology through practical learning. We support schools and STEM centres with robotics and computer labs, curriculum, teacher training and technical support."
+        title="Build a Stronger STEAM Learning Environment."
+        description="Give your students more opportunities to explore technology through practical learning. We support schools and STEAM centres with robotics and computer labs, curriculum, teacher training and technical support."
         actions={
           <>
             <ButtonLink href="#partner" variant="white">
@@ -71,8 +71,8 @@ export default function SchoolsPage() {
             <SectionHeading
               align="left"
               eyebrow="WHAT WE OFFER"
-              title="Everything Your School Needs to Teach STEM."
-              description="Choose a single service or combine them into a complete STEM programme for your institution."
+              title="Everything Your School Needs to Teach STEAM."
+              description="Choose a single service or combine them into a complete STEAM programme for your institution."
             />
             <div className="mt-12">
               <SchoolServiceGrid />
@@ -94,8 +94,8 @@ export default function SchoolsPage() {
         <div className="container-site">
           <SectionHeading
             eyebrow="FROM EQUIPMENT TO FULL IMPLEMENTATION"
-            title="Build a Sustainable STEM Programme."
-            description="We equip schools and STEM centres with the technology, curriculum, training and support needed to build STEM programmes that last."
+            title="Build a Sustainable STEAM Programme."
+            description="We equip schools and STEAM centres with the technology, curriculum, training and support needed to build STEAM programmes that last."
             tone="dark"
           />
           <ul className="mt-12 grid gap-[20px] sm:grid-cols-2 lg:mt-[60px] lg:gap-[30px] xl:grid-cols-3">
@@ -135,8 +135,8 @@ export default function SchoolsPage() {
         <div className="container-site">
           <SectionHeading
             eyebrow="HOW IT WORKS"
-            title="A Simple Path to Practical STEM."
-            description="We work alongside your leadership and teachers at every step, so STEM becomes a lasting part of your school."
+            title="A Simple Path to Practical STEAM."
+            description="We work alongside your leadership and teachers at every step, so STEAM becomes a lasting part of your school."
           />
           <ol className="mt-14 grid gap-[30px] sm:grid-cols-2 lg:mt-[60px] xl:grid-cols-4">
             {steps.map((s, i) => (
@@ -163,8 +163,8 @@ export default function SchoolsPage() {
       <div id="partner" className="scroll-mt-8">
         <CtaBanner
           eyebrow="LET'S WORK TOGETHER"
-          title="Bring Practical STEM to Your School."
-          description="Book a free consultation and we'll put together a STEM plan that fits your learners, staff and budget."
+          title="Bring Practical STEAM to Your School."
+          description="Book a free consultation and we'll put together a STEAM plan that fits your learners, staff and budget."
           image="/images/teach-electronics.webp"
           imageAlt="Student working on an electronics kit at her desk"
           actions={

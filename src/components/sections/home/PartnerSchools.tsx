@@ -16,7 +16,7 @@ export function PartnerSchools({ id, showCta = false }: Props) {
         <SectionHeading
           eyebrow="OUR PARTNER SCHOOLS"
           title="Trusted by Schools Across Accra and Tema."
-          description={`We are proud to bring practical STEM learning to ${partnerSchools.length} partner schools and counting.`}
+          description={`We are proud to bring practical STEAM learning to ${partnerSchools.length} partner schools and counting.`}
           tone="dark"
         />
         <ul className="mt-12 flex flex-wrap justify-center gap-[20px] lg:mt-[60px] lg:gap-[24px]">

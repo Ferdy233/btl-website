@@ -38,7 +38,7 @@ export function ProductsTeaser() {
         <div className="relative aspect-[5/4] w-full md:aspect-square xl:-my-[41px] xl:aspect-[1074/604]">
           <Image
             src="/images/products-kits.webp"
-            alt="Robotics and STEM kits displayed on stepped blue podiums"
+            alt="Robotics and STEAM kits displayed on stepped blue podiums"
             fill
             sizes="(min-width: 1280px) 58vw, (min-width: 768px) 50vw, 100vw"
             className="object-cover object-[78%_center] xl:object-contain"

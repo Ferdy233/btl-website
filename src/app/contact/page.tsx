@@ -27,6 +27,7 @@ const fields: Field[] = [
       { value: "school", label: "School partnership" },
       { value: "products", label: "Products & kits" },
       { value: "tech", label: "Technology solutions" },
+      { value: "competitions", label: "International competitions" },
       { value: "other", label: "Something else" },
     ],
   },
@@ -57,7 +58,7 @@ const faqs = [
   },
   {
     q: "Can you come to our school?",
-    a: "Yes. We partner with schools to set up STEM spaces, supply equipment, train teachers and run sessions on site.",
+    a: "Yes. We partner with schools to set up STEAM spaces, supply equipment, train teachers and run sessions on site.",
   },
 ];
 

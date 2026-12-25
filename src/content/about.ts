@@ -18,12 +18,12 @@ export const purpose = [
 
 export const aboutServices = [
   {
-    title: "STEM Education & Robotics",
+    title: "STEAM Education & Robotics",
     text: "We introduce young learners to robotics, coding, electronics, artificial intelligence and other emerging technologies through practical, engaging learning experiences.",
-    bullets: ["Robotics & coding", "Electronics, IoT & AI", "3D design & game development", "School STEM implementation"],
+    bullets: ["Robotics & coding", "Electronics, IoT & AI", "3D design & game development", "School STEAM implementation"],
     cta: { label: "Explore Programmes", href: "/programs" },
     image: "/images/teach-robotics.webp",
-    alt: "Children assembling a robot together in a STEM class",
+    alt: "Children assembling a robot together in a STEAM class",
   },
   {
     title: "Technology & Digital Solutions",
@@ -87,7 +87,7 @@ export const audiences = [
   },
   {
     title: "Schools & Educators",
-    text: "Schools and institutions that want to strengthen STEM learning with equipment, curriculum support, teacher training and technical help.",
+    text: "Schools and institutions that want to strengthen STEAM learning with equipment, curriculum support, teacher training and technical help.",
     image: "/images/schools-2.webp",
     alt: "Teacher guiding pupils as they program a robot car",
   },

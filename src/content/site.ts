@@ -3,7 +3,7 @@ export const site = {
   shortName: "BTL",
   tagline: "Building Innovation. Empowering Futures.",
   description:
-    "Bonwire Tech Lab is a technology and innovation company making technology practical, accessible and meaningful through STEM education, robotics and digital solutions.",
+    "Bonwire Tech Lab is a technology and innovation company making technology practical, accessible and meaningful through STEAM education, robotics and digital solutions.",
   contact: {
     address: "Spintex Road, Rainbow, Accra, Ghana",
     landmark: "Same yard as Chickenman",
@@ -40,10 +40,11 @@ export const mainNav: NavLink[] = [
   { label: "Schools & Institutions", href: "/schools" },
   { label: "Products", href: "/products" },
   { label: "Technology Solutions", href: "/technology-solutions" },
+  { label: "Competitions", href: "/competitions" },
 ];
 
 export const moreNav: NavLink[] = [
-  { label: "Saturday STEM Classes", href: "/programs#saturday-classes" },
+  { label: "Saturday STEAM Classes", href: "/programs#saturday-classes" },
   { label: "Learning Pathways", href: "/programs#pathways" },
   { label: "Contact Us", href: "/contact" },
 ];
@@ -56,6 +57,7 @@ export const footerNav = {
     { label: "Schools & Institutions", href: "/schools" },
     { label: "Products", href: "/products" },
     { label: "Technology Solutions", href: "/technology-solutions" },
+    { label: "International Competitions", href: "/competitions" },
   ],
   programmes: [
     { label: "Robotics & Automation", href: "/programs#robotics-automation" },
@@ -64,7 +66,7 @@ export const footerNav = {
     { label: "Artificial Intelligence", href: "/programs#artificial-intelligence" },
     { label: "3D Design & Printing", href: "/programs#3d-design-printing" },
     { label: "Game Development", href: "/programs#game-development" },
-    { label: "Saturday STEM Classes", href: "/programs#saturday-classes" },
+    { label: "Saturday STEAM Classes", href: "/programs#saturday-classes" },
   ],
   support: [
     { label: "Help Center", href: "/contact#faq" },

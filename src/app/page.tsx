@@ -27,7 +27,7 @@ export default function HomePage() {
             Innovators Today.
           </>
         }
-        description="We equip young minds with practical STEM skills and help businesses and institutions solve real-world challenges through innovative technology solutions."
+        description="We equip young minds with practical STEAM skills and help businesses and institutions solve real-world challenges through innovative technology solutions."
         actions={
           <>
             <ButtonLink href={registerUrl} variant="white">
@@ -52,7 +52,7 @@ export default function HomePage() {
       <CtaBanner
         eyebrow="LET'S CREATE WHAT'S NEXT"
         title="Ready to Build Something Amazing?"
-        description="Whether you're looking to introduce your child to technology, bring STEM learning to your school or develop a digital solution for your organisation, Bonwire Tech Lab is ready to help you get started."
+        description="Whether you're looking to introduce your child to technology, bring STEAM learning to your school or develop a digital solution for your organisation, Bonwire Tech Lab is ready to help you get started."
         actions={
           <>
             <ButtonLink href="/contact" variant="white">

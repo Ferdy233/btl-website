@@ -11,7 +11,7 @@ import { formatCedis, primebookStandard, productGroups } from "@/content/product
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Robotics kits, electronics sets and classroom STEM bundles that spark creativity and hands-on learning at home and in school.",
+    "Robotics kits, electronics sets and classroom STEAM bundles that spark creativity and hands-on learning at home and in school.",
 };
 
 export default function ProductsPage() {
@@ -55,7 +55,7 @@ export default function ProductsPage() {
           <div className="relative aspect-[1074/604] w-full">
             <Image
               src="/images/products-kits.webp"
-              alt="Robotics and STEM kits displayed on stepped blue podiums"
+              alt="Robotics and STEAM kits displayed on stepped blue podiums"
               fill
               preload
               sizes="(min-width: 1024px) 55vw, 100vw"
@@ -70,7 +70,7 @@ export default function ProductsPage() {
           <SectionHeading
             eyebrow="OUR KITS"
             title="Kits for Every Age and Ambition."
-            description="Robotics, electronics and coding kits, plus affordable Primebook laptops, for learners at home and in school. Buying for a classroom or STEM centre? Ask us about quantities."
+            description="Robotics, electronics and coding kits, plus affordable Primebook laptops, for learners at home and in school. Buying for a classroom or STEAM centre? Ask us about quantities."
           />
 
           <div className="mt-14 flex flex-col gap-14 lg:mt-[60px] lg:gap-[70px]">
@@ -181,7 +181,7 @@ export default function ProductsPage() {
       <CtaBanner
         eyebrow="BUYING FOR A SCHOOL?"
         title="Equip a Whole Classroom."
-        description="We supply kits in classroom quantities, set up your STEM space and train your teachers to use every piece of equipment with confidence."
+        description="We supply kits in classroom quantities, set up your STEAM space and train your teachers to use every piece of equipment with confidence."
         image="/images/schools-1.webp"
         imageAlt="Students building a model house with electronics"
         actions={
