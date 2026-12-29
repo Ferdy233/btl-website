@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Bot, Code2, Presentation, Trophy } from "lucide-react";
+import Link from "next/link";
+import { Bot, Code2, Plane, Presentation, Trophy } from "lucide-react";
 import { competitions } from "@/content/competitions";
 import { enrolUrl, site } from "@/content/site";
 import { ButtonLink } from "@/components/ui/Button";
@@ -79,27 +80,43 @@ export default function CompetitionsPage() {
           <SectionHeading
             eyebrow="COMPETITIONS"
             title="Where Our Learners Compete."
-            description="International robotics and STEAM competitions our teams prepare for."
+            description="Our teams have taken their robots to international competitions, and explored the world along the way. Here are their stories."
           />
           {competitions.length ? (
-            <ul className="mt-14 grid gap-[30px] md:grid-cols-2 lg:mt-[60px]">
+            <ul className={`mt-14 grid gap-[30px] lg:mt-[60px] ${competitions.length === 1 ? "mx-auto max-w-[640px]" : competitions.length === 2 || competitions.length === 4 ? "md:grid-cols-2" : "md:grid-cols-2 xl:grid-cols-3"}`}>
               {competitions.map((c) => (
-                <li key={c.name} className="flex flex-col overflow-hidden rounded-card bg-navy-800">
-                  {c.image && (
-                    <div className="relative aspect-[16/9]">
-                      <Image src={c.image} alt={c.name} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+                <li key={c.slug}>
+                  <Link
+                    href={`/competitions/${c.slug}`}
+                    className="group flex h-full flex-col overflow-hidden rounded-card bg-navy-800 transition-transform hover:-translate-y-1"
+                  >
+                    <div className="relative aspect-[4/3] overflow-hidden">
+                      <Image
+                        src={c.cover.src}
+                        alt={c.cover.alt}
+                        fill
+                        sizes="(min-width: 768px) 50vw, 100vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      {c.result ? (
+                        <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full bg-gold px-4 py-2 text-[14px] font-semibold text-navy-950">
+                          <Trophy aria-hidden className="size-4" /> {c.result}
+                        </span>
+                      ) : c.tag ? (
+                        <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-[14px] font-semibold text-navy-950">
+                          <Plane aria-hidden className="size-4" /> {c.tag}
+                        </span>
+                      ) : null}
                     </div>
-                  )}
-                  <div className="flex flex-1 flex-col gap-[12px] p-[26px]">
-                    <h3 className="text-h3">{c.name}</h3>
-                    {c.when && <p className="text-[14px] font-semibold text-gold">{c.when}</p>}
-                    <p className="text-[16px] leading-[26px] text-white/85">{c.text}</p>
-                    {c.result && (
-                      <p className="mt-auto flex items-start gap-2 pt-2 text-[16px] font-semibold">
-                        <Trophy aria-hidden className="mt-0.5 size-5 shrink-0 text-gold" /> {c.result}
-                      </p>
-                    )}
-                  </div>
+                    <div className="flex flex-1 flex-col gap-[12px] p-[26px]">
+                      <p className="text-[14px] font-semibold tracking-wide text-gold uppercase">{c.when}</p>
+                      <h3 className="text-h3">{c.title}</h3>
+                      <p className="text-[16px] leading-[26px] text-white/85">{c.summary}</p>
+                      <span className="mt-auto pt-2 text-[16px] font-semibold underline-offset-4 group-hover:underline">
+                        Read the story and see photos <span aria-hidden>→</span>
+                      </span>
+                    </div>
+                  </Link>
                 </li>
               ))}
             </ul>
